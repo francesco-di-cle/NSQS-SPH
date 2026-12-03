@@ -1,0 +1,56 @@
+# Build outputs and executables
+/build/
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+# Executables built without the .exe suffix (Linux, macOS)
+/sph_newtonian
+/xcfc_*
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# LaTeX auxiliary files (docs/method_xcfc.pdf stays tracked)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc
+
+# Run outputs: keep the directory, ignore what runs write into it
+/runs/*
+!/runs/.gitkeep
+# Scratch output directory used by the recipes in docs/MANUAL_MERGER.md
+/out/
+
+# Star artifacts (built locally with the star routes)
+/stars/
+*.xstar
+*.xstar.*
+
+# Output written by the test harnesses; the one unit test stays tracked
+/tests/*
+!/tests/test_validate_xcfc_qsqs.py
+
+# Editor and OS clutter
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
